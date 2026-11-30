@@ -1,6 +1,6 @@
 {
   "_format": 2,
-  "_saved_at": "2026-11-28T04:11:07+00:00",
+  "_saved_at": "2026-11-30T03:21:07+00:00",
   "_url": "https://therightworkshop.com/car-insurance-broker-vs-direct-singapore/",
   "_viewport": "desktop",
   "h1_count": 1,
@@ -10,8 +10,7 @@
   "images_total": 11,
   "internal_links": 100,
   "layout_defects": [
-    "element_overlap|li",
-    "element_overlap|p"
+    "element_overlap|li"
   ],
   "sections": 8,
   "standards": {
@@ -23,5 +22,5 @@
     "meta_description": true,
     "title": true
   },
-  "text_len": 16548
+  "text_len": 16538
 }

@@ -1,6 +1,6 @@
 {
   "_format": 2,
-  "_saved_at": "2026-11-30T03:16:28+00:00",
+  "_saved_at": "2026-12-01T11:11:01+00:00",
   "_url": "https://therightworkshop.com/brands/honda/",
   "_viewport": "desktop",
   "h1_count": 1,
@@ -8,9 +8,9 @@
   "has_nav": true,
   "images_ok": 11,
   "images_total": 11,
-  "internal_links": 103,
+  "internal_links": 107,
   "layout_defects": [],
-  "sections": 14,
+  "sections": 15,
   "standards": {
     "address_unit": true,
     "alt_text": false,
@@ -20,5 +20,5 @@
     "meta_description": true,
     "title": true
   },
-  "text_len": 13662
+  "text_len": 15934
 }

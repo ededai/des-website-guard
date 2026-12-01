@@ -1,6 +1,6 @@
 {
   "_format": 2,
-  "_saved_at": "2026-11-30T03:24:17+00:00",
+  "_saved_at": "2026-12-01T11:13:00+00:00",
   "_url": "https://therightworkshop.com/brands/audi/",
   "_viewport": "phone",
   "h1_count": 1,
@@ -8,12 +8,12 @@
   "has_nav": true,
   "images_ok": 11,
   "images_total": 11,
-  "internal_links": 110,
+  "internal_links": 116,
   "layout_defects": [
     "tap_target_small|a",
     "tap_target_small|a.footer-social-btn"
   ],
-  "sections": 14,
+  "sections": 15,
   "standards": {
     "address_unit": true,
     "alt_text": false,
@@ -23,5 +23,5 @@
     "meta_description": true,
     "title": true
   },
-  "text_len": 15575
+  "text_len": 17904
 }

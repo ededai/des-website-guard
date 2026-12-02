@@ -1,6 +1,6 @@
 {
   "_format": 2,
-  "_saved_at": "2026-12-01T11:19:31+00:00",
+  "_saved_at": "2026-12-02T17:53:32+00:00",
   "_url": "https://therightworkshop.com/what-is-the-right-workshop-singapore/",
   "_viewport": "phone",
   "h1_count": 1,
@@ -8,7 +8,7 @@
   "has_nav": true,
   "images_ok": 11,
   "images_total": 11,
-  "internal_links": 109,
+  "internal_links": 110,
   "layout_defects": [
     "element_overlap|p",
     "tap_target_small|a",
@@ -24,5 +24,5 @@
     "meta_description": true,
     "title": true
   },
-  "text_len": 10019
+  "text_len": 10017
 }

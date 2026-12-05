@@ -1,6 +1,6 @@
 {
   "_format": 2,
-  "_saved_at": "2026-12-04T11:28:49+00:00",
+  "_saved_at": "2026-12-05T04:02:55+00:00",
   "_url": "https://therightworkshop.com/topics/servicing/",
   "_viewport": "phone",
   "h1_count": 1,
@@ -8,7 +8,7 @@
   "has_nav": true,
   "images_ok": 32,
   "images_total": 32,
-  "internal_links": 137,
+  "internal_links": 140,
   "layout_defects": [
     "tap_target_small|a",
     "tap_target_small|a.footer-social-btn"
@@ -23,5 +23,5 @@
     "meta_description": true,
     "title": true
   },
-  "text_len": 7851
+  "text_len": 7867
 }

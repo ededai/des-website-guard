@@ -1,6 +1,6 @@
 {
   "_format": 2,
-  "_saved_at": "2026-12-04T11:12:54+00:00",
+  "_saved_at": "2026-12-05T03:47:42+00:00",
   "_url": "https://therightworkshop.com/brands/mercedes-benz/e-class-w212-w213-common-problems-singapore/",
   "_viewport": "phone",
   "h1_count": 1,
@@ -8,7 +8,7 @@
   "has_nav": true,
   "images_ok": 4,
   "images_total": 4,
-  "internal_links": 103,
+  "internal_links": 106,
   "layout_defects": [
     "element_overlap|p",
     "tap_target_small|a",
@@ -24,5 +24,5 @@
     "meta_description": true,
     "title": true
   },
-  "text_len": 17226
+  "text_len": 17242
 }

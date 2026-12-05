@@ -1,6 +1,6 @@
 {
   "_format": 2,
-  "_saved_at": "2026-12-04T11:13:08+00:00",
+  "_saved_at": "2026-12-05T03:48:13+00:00",
   "_url": "https://therightworkshop.com/brands/mercedes-benz/servicing-cost-singapore/",
   "_viewport": "desktop",
   "h1_count": 1,
@@ -8,7 +8,7 @@
   "has_nav": true,
   "images_ok": 4,
   "images_total": 4,
-  "internal_links": 107,
+  "internal_links": 110,
   "layout_defects": [
     "element_overlap|li"
   ],
@@ -22,5 +22,5 @@
     "meta_description": true,
     "title": true
   },
-  "text_len": 11973
+  "text_len": 11989
 }

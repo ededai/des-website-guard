@@ -1,6 +1,6 @@
 {
   "_format": 2,
-  "_saved_at": "2026-12-07T03:57:37+00:00",
+  "_saved_at": "2026-12-09T07:10:06+00:00",
   "_url": "https://therightworkshop.com/topics/maintenance/",
   "_viewport": "desktop",
   "h1_count": 1,
@@ -8,7 +8,7 @@
   "has_nav": true,
   "images_ok": 33,
   "images_total": 33,
-  "internal_links": 138,
+  "internal_links": 141,
   "layout_defects": [],
   "sections": 4,
   "standards": {
@@ -20,5 +20,5 @@
     "meta_description": true,
     "title": true
   },
-  "text_len": 8242
+  "text_len": 8258
 }

@@ -116,7 +116,7 @@ def test_escalation_message_names_the_age_and_owner():
     log = _log_with_open_finding(DAY0)
     out = report.escalations(log, now=DAY0 + timedelta(days=7))
     txt = report.format_escalation(out[0], now=DAY0 + timedelta(days=7))
-    assert "7 days" in txt and "booking form is dead" in txt and "Codi" in txt
+    assert "7 days" in txt and "booking form is dead" in txt and "In-charge: Ed" in txt
 
 
 def test_corrupt_timestamp_does_not_crash_escalation():

@@ -35,7 +35,7 @@ BUG_LOG = "bug-log-v2.jsonl"
 # finding earns another mention as it ages: once at a week, once harder at a
 # fortnight. Twice, not daily.
 ESCALATE_DAYS = (7, 14)
-OWNER_LABEL = {"bryan": "Bryan", "cole": "Cole", "codi": "Codi", "dom": "Dom"}
+OWNER_LABEL = {"bryan": "Bryan", "cole": "Cole", "codi": "Ed", "dom": "Dom"}
 
 
 # ---------------------------------------------------------------- bug log

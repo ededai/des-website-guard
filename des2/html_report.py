@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REPORTS_DIR = ROOT / "reports"
 KEEP_PER_SITE = 10
 
-OWNER_LABEL = {"bryan": "Bryan", "cole": "Cole", "codi": "Codi", "dom": "Dom"}
+OWNER_LABEL = {"bryan": "Bryan", "cole": "Cole", "codi": "Ed", "dom": "Dom"}
 # breakage: something is provably wrong. layout: visual regression. standard_lost:
 # a page had something and lost it. Colors only; the label text is the kind itself.
 KIND_COLOR = {"breakage": "#7a1f1f", "layout": "#9a7d0a", "standard_lost": "#1f4f7a"}

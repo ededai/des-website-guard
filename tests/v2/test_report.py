@@ -53,7 +53,7 @@ def test_regression_returning_reopens_and_alerts():
 
 def test_alert_message_names_the_evidence():
     txt = report.format_alert(_f())
-    assert "https://x/i.jpg" in txt and "404" in txt and "Codi" in txt
+    assert "https://x/i.jpg" in txt and "404" in txt and "In-charge: Ed" in txt
 
 
 def test_layout_finding_reports_measured_numbers():

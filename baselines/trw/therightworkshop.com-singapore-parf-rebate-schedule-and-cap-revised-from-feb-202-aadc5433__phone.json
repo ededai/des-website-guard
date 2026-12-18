@@ -1,6 +1,6 @@
 {
   "_format": 2,
-  "_saved_at": "2026-12-17T02:40:34+00:00",
+  "_saved_at": "2026-12-18T01:47:49+00:00",
   "_url": "https://therightworkshop.com/singapore-parf-rebate-schedule-and-cap-revised-from-feb-2026/",
   "_viewport": "phone",
   "h1_count": 1,
@@ -8,7 +8,7 @@
   "has_nav": true,
   "images_ok": 11,
   "images_total": 11,
-  "internal_links": 105,
+  "internal_links": 109,
   "layout_defects": [
     "tap_target_small|a",
     "tap_target_small|a.footer-social-btn"
@@ -23,5 +23,5 @@
     "meta_description": true,
     "title": true
   },
-  "text_len": 7810
+  "text_len": 7372
 }

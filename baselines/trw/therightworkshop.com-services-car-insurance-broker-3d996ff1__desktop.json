@@ -1,6 +1,6 @@
 {
   "_format": 2,
-  "_saved_at": "2026-12-18T01:48:19+00:00",
+  "_saved_at": "2026-12-19T01:41:25+00:00",
   "_url": "https://therightworkshop.com/services/car-insurance-broker/",
   "_viewport": "desktop",
   "h1_count": 1,
@@ -8,7 +8,7 @@
   "has_nav": true,
   "images_ok": 9,
   "images_total": 9,
-  "internal_links": 107,
+  "internal_links": 108,
   "layout_defects": [
     "element_overlap|li"
   ],
@@ -22,5 +22,5 @@
     "meta_description": true,
     "title": true
   },
-  "text_len": 15661
+  "text_len": 15699
 }

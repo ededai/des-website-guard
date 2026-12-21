@@ -1,6 +1,6 @@
 {
   "_format": 2,
-  "_saved_at": "2026-12-14T09:57:35+00:00",
+  "_saved_at": "2026-12-21T01:06:57+00:00",
   "_url": "https://therightworkshop.com/hybrid-engine-burning-oil-singapore/",
   "_viewport": "tablet",
   "h1_count": 1,
@@ -8,7 +8,7 @@
   "has_nav": true,
   "images_ok": 11,
   "images_total": 11,
-  "internal_links": 119,
+  "internal_links": 124,
   "layout_defects": [
     "tap_target_small|a",
     "tap_target_small|a.footer-social-btn"
@@ -23,5 +23,5 @@
     "meta_description": true,
     "title": true
   },
-  "text_len": 11887
+  "text_len": 12288
 }

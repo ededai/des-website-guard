@@ -1,6 +1,6 @@
 {
   "_format": 2,
-  "_saved_at": "2026-12-14T10:09:13+00:00",
+  "_saved_at": "2026-12-21T01:16:20+00:00",
   "_url": "https://therightworkshop.com/coe-results/june-2026-1st-bidding/",
   "_viewport": "phone_small",
   "h1_count": 1,
@@ -8,7 +8,7 @@
   "has_nav": true,
   "images_ok": 4,
   "images_total": 4,
-  "internal_links": 98,
+  "internal_links": 99,
   "layout_defects": [
     "element_overlap|p",
     "tap_target_small|a",
@@ -24,5 +24,5 @@
     "meta_description": true,
     "title": true
   },
-  "text_len": 7197
+  "text_len": 7190
 }

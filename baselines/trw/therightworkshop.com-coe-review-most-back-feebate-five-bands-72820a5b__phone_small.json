@@ -1,6 +1,6 @@
 {
   "_format": 2,
-  "_saved_at": "2026-12-14T09:56:53+00:00",
+  "_saved_at": "2026-12-21T01:12:10+00:00",
   "_url": "https://therightworkshop.com/coe-review-most-back-feebate-five-bands/",
   "_viewport": "phone_small",
   "h1_count": 1,
@@ -8,7 +8,7 @@
   "has_nav": true,
   "images_ok": 8,
   "images_total": 8,
-  "internal_links": 103,
+  "internal_links": 108,
   "layout_defects": [
     "tap_target_small|a",
     "tap_target_small|a.tag-chip"
@@ -23,5 +23,5 @@
     "meta_description": true,
     "title": true
   },
-  "text_len": 9033
+  "text_len": 8579
 }

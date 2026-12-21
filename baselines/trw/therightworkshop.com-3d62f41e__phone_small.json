@@ -1,20 +1,22 @@
 {
   "_format": 2,
-  "_saved_at": "2026-12-14T09:53:25+00:00",
+  "_saved_at": "2026-12-21T01:23:46+00:00",
   "_url": "https://therightworkshop.com/",
   "_viewport": "phone_small",
   "h1_count": 1,
   "has_footer": true,
   "has_nav": true,
-  "images_ok": 40,
-  "images_total": 40,
-  "internal_links": 134,
+  "images_ok": 29,
+  "images_total": 29,
+  "internal_links": 148,
   "layout_defects": [
+    "element_overlap|p",
     "tap_target_small|a",
+    "tap_target_small|a.hx-map",
     "tap_target_small|button.rc-dot",
     "tap_target_small|button.rc-dot.active"
   ],
-  "sections": 33,
+  "sections": 36,
   "standards": {
     "address_unit": true,
     "alt_text": false,
@@ -24,5 +26,5 @@
     "meta_description": true,
     "title": true
   },
-  "text_len": 12445
+  "text_len": 11653
 }

@@ -1,6 +1,6 @@
 {
   "_format": 2,
-  "_saved_at": "2026-12-20T01:16:59+00:00",
+  "_saved_at": "2026-12-21T01:00:52+00:00",
   "_url": "https://therightworkshop.com/contact/",
   "_viewport": "desktop",
   "h1_count": 1,
@@ -8,7 +8,7 @@
   "has_nav": true,
   "images_ok": 4,
   "images_total": 4,
-  "internal_links": 85,
+  "internal_links": 84,
   "layout_defects": [
     "element_overlap|li"
   ],
@@ -22,5 +22,5 @@
     "meta_description": true,
     "title": true
   },
-  "text_len": 2175
+  "text_len": 2158
 }

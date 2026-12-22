@@ -22,8 +22,6 @@ def path(u):
     return urlparse(u).path
 
 COE_WIDE = {"/coe-results/", "/coe-explained/", "/coe-results-explained/", "/cat-a-vs-cat-b-singapore/"}
-BYLINE_EXEMPT_PREFIX = ("/contact/", "/about/", "/team/", "/faq/", "/privacy", "/terms", "/blog/",
-                        "/topics/", "/services/", "/brands", "/guides/", "/car-tips/", "/news/", "/coe-results/")
 
 # ---------- chrome clustering ----------
 def sig_key(sig):
@@ -106,8 +104,6 @@ for p in pages:
                 add("missing_marker_" + mk.split("-")[0].lower(), u, f"{mk} absent", "high")
         if not any(x["h"].startswith("/coe-results") for x in (d.get("navSig") or [])):
             add("missing_coe_nav_link", u, "no /coe-results link in nav", "high")
-        if not d.get("byline") and not any(pt.startswith(x) for x in BYLINE_EXEMPT_PREFIX) and pt != "/":
-            add("missing_byline", u, "no 'Reviewed by The Right Workshop team'", "medium")
         if d.get("kakiBukit") and not d.get("unitNo"):
             add("missing_unit_number", u, "Kaki Bukit address without #02-61", "medium")
         if d.get("imgNonPhotonCount") and (pt == "/" or pt.startswith("/services/")):

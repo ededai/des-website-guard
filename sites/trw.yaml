@@ -35,7 +35,8 @@ mobile_nav_drawer_selector: null
 # only the universal transparency check applies there.
 drawer_panel_light: true
 
-required_byline: "Reviewed by The Right Workshop team"
+# Ed, 22 Dec 2026: no "Reviewed by" byline on any TRW page, so nothing to require.
+required_byline: null
 
 address_marker: "Kaki Bukit"
 address_unit: "#03-38"

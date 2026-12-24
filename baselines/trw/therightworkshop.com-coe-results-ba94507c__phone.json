@@ -1,6 +1,6 @@
 {
   "_format": 2,
-  "_saved_at": "2026-12-23T02:43:24+00:00",
+  "_saved_at": "2026-12-24T02:51:47+00:00",
   "_url": "https://therightworkshop.com/coe-results/",
   "_viewport": "phone",
   "h1_count": 1,
@@ -13,7 +13,7 @@
     "tap_target_small|a",
     "tap_target_small|a.footer-social-btn"
   ],
-  "sections": 16,
+  "sections": 15,
   "standards": {
     "address_unit": true,
     "alt_text": false,
@@ -23,5 +23,5 @@
     "meta_description": true,
     "title": true
   },
-  "text_len": 7640
+  "text_len": 7578
 }
